@@ -1,6 +1,6 @@
-<div align="center">
+<!-- <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d3a,50:0a2a30,100:0d1c3a&height=110&section=header&animation=fadeIn" width="100%" alt="Header Banner" />
-</div>
+</div> -->
 
 <div align="center">
   <img src="./profile-card.svg" width="100%" alt="Vedant Gunjal - Full Stack Developer and Graphic Designer" />
