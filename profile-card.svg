@@ -78,7 +78,7 @@
     <text class="pillText" x="380" y="229">Java</text>
 
     <rect class="pill" x="436" y="205" width="90" height="38" rx="19"/>
-    <text class="pillText" x="481" y="229">Python</text>
+    <text class="pillText" x="481" y="229">Express.JS</text>
 
     <rect class="pill" x="542" y="205" width="84" height="38" rx="19"/>
     <text class="pillText" x="584" y="229">React</text>
