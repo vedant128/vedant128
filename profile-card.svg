@@ -89,7 +89,7 @@
     <text class="stat" x="835" y="140">10+</text>
     <text class="statLabel" x="835" y="168">PROJECTS BUILT</text>
     <line x1="780" y1="190" x2="890" y2="190" stroke="#5eead4" stroke-opacity="0.25"/>
-    <text class="stat" x="835" y="236" font-size="30" style="font-size:30px">8.99</text>
+    <text class="stat" x="835" y="236" font-size="30" style="font-size:30px">9.07</text>
     <text class="statLabel" x="835" y="255" style="font-size:11px">CGPA</text>
   </g>
 
