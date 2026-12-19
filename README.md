@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Vedant%20Gunjal&fontSize=62&fontColor=00F0FF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Graphic%20Designer&descSize=18&descColor=C9D1D9&descAlignY=62&animation=fadeIn" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d3a,50:0a2a30,100:0d1c3a&height=110&section=header&animation=fadeIn" width="100%" alt="Header Banner" />
+</div>
+
+<div align="center">
+  <img src="./profile-card.svg" width="100%" alt="Vedant Gunjal - Full Stack Developer and Graphic Designer" />
 </div>
 
 <div align="center">
@@ -27,8 +31,9 @@
 
 <div align="center">
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=vedant128&label=Profile%20Views&color=00b8d4&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/vedant128?label=Followers&style=flat-square&color=7c4dff&logo=github" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=vedant128&label=Visitors&color=14b8a6&style=for-the-badge&logo=github" alt="Visitors" />
+  <img src="https://img.shields.io/github/followers/vedant128?label=Followers&style=for-the-badge&color=3b82f6&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/vedant128?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=0d9488&logo=github" alt="Stars" />
 </div>
 
 <br/>
@@ -135,6 +140,8 @@ reach_me:    vedantgunjal2005@gmail.com
   <a href="https://www.linkedin.com/in/vedant-satish-gunjal-995890257"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/vedant128"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://x.com/Code_Craftz"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <br/><br/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=vedant128.vedant128&left_color=0a2a30&right_color=14b8a6&left_text=You%20are%20visitor%20no." alt="Visitor counter" />
   <br/><br/>
   <i>⭐ Like my work? Drop a star on the repo!</i>
 </div>
