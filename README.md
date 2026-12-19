@@ -1,52 +1,70 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vedant%20Gunjal&fontSize=60&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Graphic%20Designer&descAlignY=55&descAlign=50" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Vedant%20Gunjal&fontSize=62&fontColor=00F0FF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Graphic%20Designer&descSize=18&descColor=C9D1D9&descAlignY=62&animation=fadeIn" alt="Header Banner" />
 </div>
 
-<h1 align="center">
-  <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=480&height=40&lines=Building+Real-World+Solutions;Designing+Clean+UIs;Tech+%26+AI+Enthusiast" alt="Typing SVG" />
-  </a>
-</h1>
-
 <div align="center">
- <a href="https://vedantgunjal.in/" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Portfolio-vedantgunjal.in-black?style=for-the-badge&logo=vercel&logoColor=white" 
-    alt="Portfolio" 
-  />
-</a>
-  <a href="mailto:vedantgunjal2005@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-vedantgunjal2005@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/vedant128">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=560&height=45&lines=Building+real-world+solutions+%F0%9F%9A%80;Designing+clean%2C+minimal+UIs+%F0%9F%8E%A8;Tech+%26+AI+enthusiast+%F0%9F%A4%96;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" />
   </a>
-
 </div>
 
-<br />
+<br/>
 
 <div align="center">
-  <p>I’m a passionate <b>Information Technology</b> student with a strong interest in <b>full-stack development</b> and <b>emerging technologies</b>. I enjoy building real-world applications using modern tools and continuously improving my problem-solving skills.</p>
+  <a href="https://vedantgunjal.in/">
+    <img src="https://img.shields.io/badge/Portfolio-vedantgunjal.in-0f0c29?style=for-the-badge&logo=vercel&logoColor=00F0FF&labelColor=0f0c29" alt="Portfolio" />
+  </a>
+  <a href="mailto:vedantgunjal2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/vedant-satish-gunjal-995890257">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/Code_Craftz">
+    <img src="https://img.shields.io/badge/X-@Code__Craftz-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=vedant128&label=Profile%20Views&color=00b8d4&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/vedant128?label=Followers&style=flat-square&color=7c4dff&logo=github" alt="Followers" />
+</div>
+
+<br/>
+
+<div align="center">
+  <p>
+    I'm an <b>Information Technology</b> student who loves <b>full-stack development</b> and <b>emerging tech</b>.<br/>
+    I build real-world apps with modern tools and sharpen my problem-solving every day.
+  </p>
 </div>
 
 <div align="center">
   <table>
     <tr>
-      <td align="center">🚀 <b>10+</b><br/>Projects Built</td>
-      <td align="center">💼 <b>1+</b><br/>Years Experience</td>
-      <td align="center">🛠️ <b>15+</b><br/>Technologies</td>
-      <td align="center">👑 <b>1+</b><br/>Leadership Roles</td>
+      <td align="center" width="150">🚀<br/><b>10+</b><br/><sub>Projects Built</sub></td>
+      <td align="center" width="150">💼<br/><b>1+</b><br/><sub>Years Experience</sub></td>
+      <td align="center" width="150">🛠️<br/><b>15+</b><br/><sub>Technologies</sub></td>
+      <td align="center" width="150">👑<br/><b>1+</b><br/><sub>Leadership Roles</sub></td>
     </tr>
   </table>
 </div>
 
----
+<br/>
 
-## 🚀 About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=2&section=header" width="100%" alt="divider" />
 
-- 👨‍💻 **Current Journey:** B.E. in Information Technology at SCOE (Expected 2027)
-- 🎯 **Currently Working On:** React Native project, Machine Learning project, and Advanced Web3 Applications.
-- 🌱 **Learning:** Advanced backend, APIs, and AI concepts.
-- 🤝 **Beliefs:** Strong teamwork, consistency, and continuous learning.
-- 📫 **How to reach me:** Shoot an email to [vedantgunjal2005@gmail.com](mailto:vedantgunjal2005@gmail.com)
+## 🧑‍💻 About Me
+
+```yaml
+name:        Vedant Gunjal
+studying:    B.E. Information Technology @ SCOE (Expected 2027)
+building:    [ React Native app, Machine Learning project, Advanced Web3 apps ]
+learning:    [ Advanced Backend, APIs, AI concepts ]
+values:      [ Teamwork, Consistency, Continuous learning ]
+reach_me:    vedantgunjal2005@gmail.com
+```
 
 <div align="center">
   <picture>
@@ -58,163 +76,67 @@
 
 ---
 
-## 💼 Work Experience
+## 💼 Experience
 
-| Role | Company / Community | Duration |
-| :--- | :--- | :--- |
-| **Web Development Intern** | NinjaBytes Technologies | *Sep 2025 - Feb 2026* |
-| **Graphic Designer** | Google Developer Group, SCOE | *Sep 2024 - Sep 2025* |
-| **Android Developer** | Infeanet Digital Solution | *Jun 2023 - Jul 2023* |
+| | Role | Where | When |
+| :-: | :--- | :--- | :--- |
+| 🌐 | **Web Development Intern** | NinjaBytes Technologies | `Sep 2025 – Feb 2026` |
+| 🎨 | **Graphic Designer** | Google Developer Group, SCOE | `Sep 2024 – Sep 2025` |
+| 📱 | **Android Developer** | Infeanet Digital Solution | `Jun 2023 – Jul 2023` |
 
 ---
 
-## 🛠️ My Favorite Tools & Technologies
+## 🛠️ Tech Arsenal
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
-        <br>React
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
-        <br>TypeScript
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
-        <br>JavaScript
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-        <br>Java
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-        <br>Python
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
-        <br>C++
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
-        <br>AWS
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-        <br>Docker
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
-        <br>Next.js
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" />
-        <br>Spring Boot
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-        <br>Node.js
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular" />
-        <br>Angular
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" />
-        <br>Tailwind
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgresql" width="48" height="48" alt="PostgreSQL" />
-        <br>PostgreSQL
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-        <br>MongoDB
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
-        <br>Redis
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" />
-        <br>Supabase
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
-        <br>Firebase
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-        <br>Git
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-        <br>GitHub
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-        <br>Linux
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
-        <br>Postman
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" />
-        <br>Figma
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
-        <br>VS Code
-      </td>
-    </tr>
-  </table>
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,java,py,cpp&perline=5" alt="Languages" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,figma&perline=5" alt="Frontend" />
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,spring,postgres,mongodb,redis,supabase,firebase&perline=7" alt="Backend" />
+
+**Cloud, DevOps & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vscode&perline=7" alt="Tools" />
+
 </div>
-
-<br/>
-
----
-
-## 🎓 Education
-
-- 🎓 **B.E. in Information Technology** — *Sinhgad College of Engineering (SCOE)* | CGPA: 8.99
-- 🎓 **Diploma in Computer Engineering** — *AISSMS Polytechnic* | 90.17%
-- 🎓 **SSC (10th)** — *SAKEM School* | 85.80%
 
 ---
 
 ## 📈 GitHub Stats
 
 <div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=vedant128&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"/>
-
-<img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=vedant128&theme=tokyonight&hide_border=true&border_radius=10"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant128&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vedant128&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true" alt="Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedant128&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
+  <br/>
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=vedant128&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak" />
+  <br/><br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedant128&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&area_color=bf91f3&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
 
+## 🎓 Education
+
+| Degree | Institute | Score |
+| :--- | :--- | :---: |
+| 🎓 **B.E. Information Technology** | Sinhgad College of Engineering (SCOE) | `CGPA 8.99` |
+| 📘 **Diploma in Computer Engineering** | AISSMS Polytechnic | `90.17%` |
+| 🏫 **SSC (10th)** | SAKEM School | `85.80%` |
+
+---
+
 <div align="center">
-  <h3>🤝 Let's Connect!</h3>
-  <a href="https://www.linkedin.com/in/vedant-satish-gunjal-995890257" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/vedant128" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://x.com/Code_Craftz" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-  <br/>
-  <br/>
-  <i>⭐ If you found this helpful or like my work, consider starring the repository!</i>
+  <h3>🤝 Let's build something together</h3>
+  <a href="https://vedantgunjal.in/"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+  <a href="https://www.linkedin.com/in/vedant-satish-gunjal-995890257"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/vedant128"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://x.com/Code_Craftz"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <br/><br/>
+  <i>⭐ Like my work? Drop a star on the repo!</i>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=120&section=footer" width="100%" alt="Footer" />
